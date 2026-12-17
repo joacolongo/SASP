@@ -39,14 +39,14 @@ Mandatory positional arguments:
   
 Optional Arguments
 * --output_dir: Directory to save outputs (default: output)
-* --max_distance: Maximum distance to connect nodes in the graph (default: 1.9)
+* --max_distance: Maximum distance to connect nodes in the graph (default: 1.75)
 * --resolution: Grid resolution for sampling outside points (default: 1.0)
 * --just_dist: Only compute and save distances, skip visualization
 * --no_contacts: Use no-contact mode (separate chains)
 
 Optional Arguments
 * --output_dir: Directory to save outputs (default: output)
-* --max_distance: Maximum distance to connect nodes in the graph (default: 1.9)
+* --max_distance: Maximum distance to connect nodes in the graph (default: 1.75)
 * --resolution: Grid resolution for sampling outside points (default: 1.0)
 * --just_dist: Only compute and save distances, skip visualization
 

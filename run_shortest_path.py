@@ -14,7 +14,7 @@ import argparse
 from functions import *  # Import all functions from functions.py
 
 
-def main(input_pdb, start_point, end_point, max_distance=1.9, resolution=1, output_dir=None, just_dist=False):
+def main(input_pdb, start_point, end_point, max_distance=1.75, resolution=1, output_dir=None, just_dist=False):
     # Step 1: Generate MSMS files
     mesh = run_msms(input_pdb, output_dir)
     print("Number of vertices:", mesh["num_vertexes"])
@@ -79,7 +79,7 @@ def main(input_pdb, start_point, end_point, max_distance=1.9, resolution=1, outp
         
     return _min_dist, euclidean_distance
 
-def main_no_contacts(input_pdb, start_point, end_point, max_distance=1.9, resolution=1, output_dir=None, just_dist=False):
+def main_no_contacts(input_pdb, start_point, end_point, max_distance=1.75, resolution=1, output_dir=None, just_dist=False):
     # Step 1: Generate MSMS files
     mesh = run_msms_separate_chains(input_pdb, output_dir)
     print("Number of vertices:", mesh["num_vertexes"])
@@ -150,7 +150,7 @@ if __name__ == "__main__":
     parser.add_argument("start_point", type=float, nargs=3, help="Start point coordinates: x y z")
     parser.add_argument("end_point", type=float, nargs=3, help="End point coordinates: x y z")
     parser.add_argument("--output_dir", type=str, default="output", help="Directory to save outputs (default: 'output').")
-    parser.add_argument("--max_distance", type=float, default=1.9, help="Maximum distance to connect nodes (default: 1.9).")
+    parser.add_argument("--max_distance", type=float, default=1.75, help="Maximum distance to connect nodes (default: 1.75).")
     parser.add_argument("--resolution", type=float, default=1.0, help="Grid resolution (default: 1.0).")
     parser.add_argument("--just_dist", action="store_true", help="Only compute and save distances without visualization.")
 
