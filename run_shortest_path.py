@@ -1,7 +1,7 @@
 #!/bin/python3
 
 # ===================================================================================
-# Name.......: SASP - Shortest Accessible Surface Distance Calculator
+# Name.......: SASP - Shortest Accessible Surface Path calculator
 # Authors....: Joaquin Algorta
 # Contact....: joaquin.algorta@mpimp-golm.mpg.de
 # Description: Pipeline to compute the shortest accessible path between two points

@@ -51,7 +51,7 @@ Optional Arguments
 * --just_dist: Only compute and save distances, skip visualization
 
 Output
-* SASP.txt: Shortest accessible surface distance
+* SASP.txt: distance of the shortest accessible space path (SASP) between the two points
 * euclid.txt: Euclidean distance between the two points
 * SASP.pml: PyMOL script for visualization
 
